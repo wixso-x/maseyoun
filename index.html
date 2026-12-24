@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For Maseyoun — A Moment by @wixso</title>
+    <meta name="theme-color" content="#09090b" />
+    <meta name="description" content="A personal question, crafted for Maseyoun." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22>♥</text></svg>" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="scene">
+      <canvas id="stars" aria-hidden="true"></canvas>
+      <div class="aurora aurora-one"></div>
+      <div class="aurora aurora-two"></div>
+
+      <header class="brand" aria-label="Personal brand">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-name">Maseyoun</span>
+      </header>
+
+      <div class="edition">Private edition · 001</div>
+
+      <section class="card" aria-labelledby="question">
+        <div class="card-index" aria-hidden="true">01</div>
+        <div class="seal" aria-hidden="true">
+          <span>♥</span>
+        </div>
+
+        <p class="eyebrow"><span></span> A question for Maseyoun <span></span></p>
+        <h1 id="question">Would you make<br />my world <em>yours?</em></h1>
+        <p class="message">
+          Every moment with you feels different.<br />
+          I’d choose you, in every chapter that comes next.
+        </p>
+        <div class="extra-question" aria-label="Additional question">
+          <span>And one more thing</span>
+          <strong>Will you be my girlfriend?</strong>
+        </div>
+
+        <div class="buttons" id="buttons">
+          <button class="button yes" id="yesButton" type="button">
+            <span>Yes, I’d love to</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </button>
+          <button class="button maybe" id="maybeButton" type="button">
+            Let me think
+          </button>
+        </div>
+
+        <div class="footer-line">
+          <p>Written with intention</p>
+          <a href="https://x.com/wixso" target="_blank" rel="noreferrer">@wixso</a>
+        </div>
+      </section>
+    </main>
+
+    <div class="celebration" id="celebration" aria-live="polite" aria-hidden="true">
+      <div class="celebration-card">
+        <div class="big-heart" aria-hidden="true">♡</div>
+        <p class="celebration-kicker">Your answer made my day so beautiful</p>
+        <h2>You're my girlfriend now 🤍</h2>
+        <p>I promise to stay close, honest, and supportive, always.</p>
+        <button class="close" id="closeButton" type="button">Replay</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
